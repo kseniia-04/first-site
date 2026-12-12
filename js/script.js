@@ -61,7 +61,7 @@ function expandedMenu() {
 }
 
 function createCard(item) {
-  const imgUrl = `/assets/img/${item.url}`;
+  const imgUrl = `assets/img/${item.url}`;
   return `
     <div class="card">
 
@@ -69,7 +69,7 @@ function createCard(item) {
         <div class="rate">
           <div class="star">
               <div>
-                  <img src="/assets/icons/star.svg" alt="">
+                  <img src="assets/icons/star.svg" alt="">
               </div>
               <div>${item.rate}</div>
           </div>
@@ -130,7 +130,7 @@ function renderCom(data, containerId) {
         <div class="rate">
           <div class="star">
               <div>
-                  <img src="/assets/icons/star.svg" alt="">
+                  <img src="assets/icons/star.svg" alt="">
               </div>
               <div>${item.grade}</div>
           </div>
