@@ -80,7 +80,7 @@ body.banner-closed .header-menu {
 .header {
   display: flex;
   flex-direction: column;
-  background-image: url(assets/img/man.jpg);
+  background-image: url(/assets/img/man.jpg);
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
