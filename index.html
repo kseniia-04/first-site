@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modeva</title>
+    <link rel="stylesheet" href="/styles/style.css" />
+  </head>
+  <body>
+    <div class="content">
+      <div id="header" class="header">
+        <div class="discount" id="discount-banner">
+          <div class="discount-text">
+            Discount 20% For New Member, &nbsp;<b>ONLY FOR TODAY!!</b>
+          </div>
+          <button
+            type="button"
+            class="discount-icon"
+            id="close-discount-btn"
+            aria-label="Закрыть"
+          >
+            <img src="/assets/icons/x-mark.svg" alt="" />
+          </button>
+        </div>
+        <div class="header-menu">
+          <div class="header-title">modeva</div>
+          <div class="menu">
+            <button
+              type="button"
+              class="burger-menu"
+              id="burger-menu"
+              aria-label="Открыть главное меню"
+            >
+              <img src="/assets/icons/burger.svg" alt="" />
+            </button>
+            <div class="menu-items" id="main-menu-items">
+              <div class="menu-row">
+                <a href="?menu=catalog">Catalog</a>
+                <div class="dropdown" id="dropdown">
+                  <button
+                    type="button"
+                    class="dropdown-icon"
+                    id="dropdown-icon"
+                    aria-label="Открыть меню"
+                    aria-expanded="false"
+                    aria-controls="dropdown-menu"
+                  >
+                    <img src="/assets/icons/chevron-down.svg" alt="" />
+                  </button>
+                  <ul id="dropdown-menu" class="dropdown-menu" role="menu">
+                    <li>
+                      <a href="?menu=catalog&subsection=woman">Woman</a>
+                    </li>
+                    <li>
+                      <a href="?menu=catalog&subsection=man">Man</a>
+                    </li>
+                    <li>
+                      <a href="?menu=catalog&subsection=children">Children</a>
+                    </li>
+                    <li>
+                      <a href="?menu=catalog&subsection=accessories"
+                        >Accessories</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div><a href="?menu=sale">Sale</a></div>
+              <div><a href="?menu=arrival">New Arrival</a></div>
+              <div><a href="?menu=about">About</a></div>
+            </div>
+          </div>
+          <div class="menu-search">
+            <div class="header-icons">
+              <div class="search-box">
+                <div class="search-icon">
+                  <img src="/assets/icons/magnifying-glass.svg" alt="" />
+                </div>
+                <input type="text" placeholder="Search" />
+              </div>
+              <div class="profile-dropdown" id="profile-dropdown">
+                <button class="dropdown-icon" id="profile-dropdown-icon">
+                  <img
+                    class="menu-icon"
+                    src="/assets/icons/user.svg"
+                    alt="Профиль"
+                  />
+                </button>
+              </div>
+
+              <div class="profile-overlay" id="profile-overlay">
+                <div class="profile-menu" id="profile-dropdown-menu">
+                  <button
+                    class="modal-close"
+                    id="profile-modal-close"
+                    type="button"
+                  >
+                    ×
+                  </button>
+
+                  <div class="profile-title">Вход / Регистрация</div>
+
+                  <form class="profile-form" id="profile-form" novalidate>
+                    <div class="form-group">
+                      <label class="form-label" for="email-input">Почта</label>
+                      <input
+                        class="form-input"
+                        id="email-input"
+                        type="email"
+                        placeholder="example@mail.com"
+                        autocomplete="email"
+                      />
+                      <div class="form-error" id="email-error"></div>
+                    </div>
+
+                    <div class="form-group">
+                      <label class="form-label" for="password-input"
+                        >Пароль</label
+                      >
+                      <input
+                        class="form-input"
+                        id="password-input"
+                        type="password"
+                        placeholder="Минимум 8 символов"
+                        autocomplete="new-password"
+                      />
+                      <div class="form-error" id="password-error"></div>
+                    </div>
+
+                    <button class="profile-submit-btn" type="submit">
+                      Войти
+                    </button>
+                    <div class="form-success" id="form-success"></div>
+                  </form>
+
+                  <div class="profile-links">
+                    <a class="profile-link" href="#">Забыли пароль?</a>
+                    <a class="profile-link" href="#">Создать аккаунт</a>
+                  </div>
+                </div>
+              </div>
+              <img
+                src="/assets/icons/shopping-cart.svg"
+                alt=""
+                class="menu-icon"
+              />
+            </div>
+          </div>
+        </div>
+        <div class="header-title-row">
+          <div class="header-title-column">
+            <div class="title1">made in Indonesia, dedicated to Indonesia</div>
+            <div class="title2">
+              Discover the Art of <br />
+              Dressing Up
+            </div>
+          </div>
+        </div>
+        <div class="scroll">
+          <div>scroll down</div>
+          <div><img src="/assets/icons/chevron-double-down.svg" alt="" /></div>
+        </div>
+      </div>
+      <div id="catalog" class="catalog">
+        <div class="formal">
+          <div class="photo">
+            <img
+              src="/assets/img/41e09ff70dac848d36b787163f2d6fc87b806080.jpg"
+              alt=""
+            />
+            <div class="text-photo">formal woman</div>
+          </div>
+          <div class="photo">
+            <img
+              src="/assets/img/c821e3b385057f30e8a04b4124732d426c8d0332.jpg"
+              alt=""
+            />
+            <div class="text-photo">formal man</div>
+          </div>
+        </div>
+        <div class="casual">
+          <img
+            src="/assets/img/e38106164a677189095f3e59f420ccfd8728c180.jpg"
+            alt=""
+          />
+          <div class="text-photo">casual style</div>
+        </div>
+      </div>
+      <div id="woman" class="woman">
+        <div class="best-dress">the best dress for the best woman</div>
+        <div class="cards" id="woman-cards"></div>
+        <div class="see-more">
+          <div>see more</div>
+          <img src="/assets/icons/arrow-right.svg" alt="" />
+        </div>
+      </div>
+      <div id="outfit" class="woman">
+        <div class="best-dress">Best outfit for your happiness</div>
+        <div class="outfit-tabs">
+          <button class="tab-btn is-active" data-tab="Jackets">Jackets</button>
+          <button class="tab-btn" data-tab="Sweaters">Sweaters</button>
+          <button class="tab-btn" data-tab="Scarfs">Scarfs</button>
+        </div>
+        <div class="cards" id="outfit-cards"></div>
+        <div class="see-more">
+          <div>see more</div>
+          <img src="/assets/icons/arrow-right.svg" alt="" />
+        </div>
+      </div>
+      <div id="services" class="woman">
+        <div class="info">
+          <div class="info-col">
+            <div class="info-inside">
+              <div class="info-inside-row">
+                <div class="round">
+                  <img src="/assets/icons/Union.svg" alt="" />
+                </div>
+              </div>
+              <div class="info-inside-row">
+                <div class="txt-info1">100% Satisfaction Guaranteed</div>
+              </div>
+              <div class="txt-info2">
+                Lorem ipsum dolor sit amet consectetur. Suspendisse laoreet
+                scelerisque morbi vulputate. Quisque bibendum eget id diam
+                elementum fringilla duis.
+              </div>
+            </div>
+          </div>
+          <div class="info-col2">
+            <div class="info-col">
+              <div class="info-inside2">
+                <div class="info-inside-row">
+                  <div class="round">
+                    <img src="/assets/icons/phone.svg" alt="" />
+                  </div>
+                </div>
+                <div class="txt-col2">
+                  <div class="txt-info1">24/7 Online Service</div>
+                  <div class="txt-info2">
+                    Lorem ipsum dolor sit amet consectetur. Suspendisse laoreet
+                    scelerisque morbi vulputate. Quisque bibendum eget id diam
+                    elementum fringilla duis.
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="info-col">
+              <div class="info-inside2">
+                <div class="info-inside-row">
+                  <div class="round">
+                    <img src="/assets/icons/rocket-launch.svg" alt="" />
+                  </div>
+                </div>
+                <div class="txt-col2">
+                  <div class="txt-info1">Fast Delivery</div>
+                  <div class="txt-info2">
+                    Lorem ipsum dolor sit amet consectetur. Suspendisse laoreet
+                    scelerisque morbi vulputate. Quisque bibendum eget id diam
+                    elementum fringilla duis.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="info-col">
+            <div class="info-inside">
+              <div class="info-inside-row">
+                <div class="round">
+                  <img src="/assets/icons/credit-card.svg" alt="" />
+                </div>
+              </div>
+              <div class="info-inside-row">
+                <div class="txt-info1">Payment With Secure System</div>
+              </div>
+              <div class="txt-info2">
+                Lorem ipsum dolor sit amet consectetur. Suspendisse laoreet
+                scelerisque morbi vulputate. Quisque bibendum eget id diam
+                elementum fringilla duis.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="reviews">
+        <div class="comments">
+          <button id="prevBtn" class="arrow-button">←</button>
+          <div class="comments-cards" id="comments-cards"></div>
+          <button id="nextBtn" class="arrow-button">→</button>
+        </div>
+      </div>
+      <div id="faq">
+        <div class="faq">
+          <div class="best-dress">Questions & Answers</div>
+
+          <div class="faq-list">
+            <div class="faq-item">
+              <button class="faq-btn">How can I track my order?</button>
+              <div class="faq-content">
+                <div class="faq-text">
+                  Lorem ipsum dolor sit amet consectetur. Suspendisse laoreet
+                  scelerisque morbi vulputate.
+                </div>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-btn">What is the refund policy?</button>
+              <div class="faq-content">
+                <div class="faq-text">
+                  Lorem ipsum dolor sit amet consectetur. Suspendisse laoreet
+                  scelerisque morbi vulputate.
+                </div>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-btn">How long does delivery take?</button>
+              <div class="faq-content">
+                <div class="faq-text">
+                  Lorem ipsum dolor sit amet consectetur. Suspendisse laoreet
+                  scelerisque morbi vulputate.
+                </div>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-btn">Do you ship internationally?</button>
+              <div class="faq-content">
+                <div class="faq-text">
+                  Lorem ipsum dolor sit amet consectetur. Suspendisse laoreet
+                  scelerisque morbi vulputate.
+                </div>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-btn">
+                Can I change my order after payment?
+              </button>
+              <div class="faq-content">
+                <div class="faq-text">
+                  Lorem ipsum dolor sit amet consectetur. Suspendisse laoreet
+                  scelerisque morbi vulputate.
+                </div>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-btn">How do I use a discount code?</button>
+              <div class="faq-content">
+                <div class="faq-text">
+                  Lorem ipsum dolor sit amet consectetur. Suspendisse laoreet
+                  scelerisque morbi vulputate.
+                </div>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-btn">Do you have physical stores?</button>
+              <div class="faq-content">
+                <div class="faq-text">
+                  Lorem ipsum dolor sit amet consectetur. Suspendisse laoreet
+                  scelerisque morbi vulputate.
+                </div>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-btn">
+                What payment methods do you accept?
+              </button>
+              <div class="faq-content">
+                <div class="faq-text">
+                  Lorem ipsum dolor sit amet consectetur. Suspendisse laoreet
+                  scelerisque morbi vulputate.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="footer" class="footer">
+        <div class="foot">
+          <div class="foot-col1">
+            <div class="txt-foot-left">modeva</div>
+            <div class="txt-foot-col">
+              <div class="txt-foot1">WhatsApp : +62 859 9999 999</div>
+              <div class="txt-foot1">Email : hello@modeva.com</div>
+              <div class="txt-foot1">
+                Address : Lorem ipsum street Block B Number 08,<br />
+                Jakarta, Indonesia, 12345
+              </div>
+            </div>
+          </div>
+          <div class="foot-row-right">
+            <div class="foot-col2">
+              <div class="txt-right"><a href="?footer=menu">Menu</a></div>
+              <div class="foot-col1">
+                <div class="txt-foot1">
+                  <a href="?footer=arrivals">New Arrivals</a>
+                </div>
+              </div>
+              <div class="foot-col1">
+                <div class="txt-foot1">
+                  <a href="?footer=formalman">Formal Men</a>
+                </div>
+              </div>
+              <div class="foot-col1">
+                <div class="txt-foot1">
+                  <a href="?footer=formalwom">Formal Woman</a>
+                </div>
+              </div>
+              <div class="foot-col1">
+                <div class="txt-foot1">
+                  <a href="?footer=casualman">Casual Man</a>
+                </div>
+              </div>
+              <div class="foot-col1">
+                <div class="txt-foot1">
+                  <a href="?footer=casualwom">Casual Woman</a>
+                </div>
+              </div>
+            </div>
+            <div class="foot-col2">
+              <div class="txt-right"><a href="?footer=help">Get Help</a></div>
+              <div class="foot-col1">
+                <div class="txt-foot1"><a href="?footer=faq">FAQ</a></div>
+              </div>
+              <div class="foot-col1">
+                <div class="txt-foot1">
+                  <a href="?footer=customer">Customer Service</a>
+                </div>
+              </div>
+              <div class="foot-col1">
+                <div class="txt-foot1">
+                  <a href="?footer=refund">Refund and Return</a>
+                </div>
+              </div>
+              <div class="foot-col1">
+                <div class="txt-foot1">
+                  <a href="?footer=terms">Terms and Conditiond</a>
+                </div>
+              </div>
+              <div class="foot-col1">
+                <div class="txt-foot1">
+                  <a href="?footer=shipping">Shipping</a>
+                </div>
+              </div>
+            </div>
+            <div class="foot-col2">
+              <div class="txt-right"><a href="?footer=catalog">Account</a></div>
+              <div class="foot-col1">
+                <div class="txt-foot1">
+                  <a href="?footer=terms">My Account</a>
+                </div>
+              </div>
+              <div class="foot-col1">
+                <div class="txt-foot1">
+                  <a href="?footer=terms">My Orders</a>
+                </div>
+              </div>
+              <div class="foot-col1">
+                <div class="txt-foot1">
+                  <a href="?footer=terms">Vouchers and Discounts</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="/js/script.js"></script>
+  </body>
+</html>
