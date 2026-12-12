@@ -16,7 +16,7 @@ body {
 }
 @font-face {
   font-family: "Lato";
-  src: url(/fonts/Lato/Lato-Regular.ttf);
+  src: url(fonts/Lato/Lato-Regular.ttf);
   font-weight: normal;
 }
 .content {
@@ -80,7 +80,7 @@ body.banner-closed .header-menu {
 .header {
   display: flex;
   flex-direction: column;
-  background-image: url(/assets/img/man.jpg);
+  background-image: url(assets/img/man.jpg);
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
