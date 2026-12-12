@@ -10,8 +10,8 @@ body {
 }
 @font-face {
   font-family: "PlayfairDisplay";
-  src: url(/fonts/playfair-display/PlayfairDisplay.ttf);
-  src: url(/fonts/playfair-display/PlayfairDisplaySC-Bold.ttf);
+  src: url(fonts/playfair-display/PlayfairDisplay.ttf);
+  src: url(fonts/playfair-display/PlayfairDisplaySC-Bold.ttf);
   font-weight: normal;
 }
 @font-face {
